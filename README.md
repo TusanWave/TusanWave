@@ -1,3 +1,4 @@
+
 <div align="center">
 
 <img src="./assets/profile-banner.svg" width="100%" alt="TusanWave, Android developer working on music apps" />
@@ -45,11 +46,12 @@ I work on Android music apps with Kotlin and Jetpack Compose. Most of my time go
 | First repository | Unlocked |
 | First pull request | Unlocked |
 | Joined GitHub | Unlocked |
-| Pull Shark | 2 merged pull requests, refresh pending |
-| Quickdraw | Not unlocked yet |
-| YOLO | Not confirmed yet |
+| Pull Shark | Criteria met with 3 merged pull requests |
+| Quickdraw | Criteria met by closing issue #4 quickly |
+| YOLO | Criteria met through a self-merged PR |
 | Pair Extraordinaire | Needs a co-authored merged commit |
 | Galaxy Brain | Needs an accepted discussion answer |
 | Starstruck | 0 / 16 stars |
+| Public Sponsor | Needs a GitHub Sponsors payment |
 
-GitHub awards these automatically. I keep this list tied to activity that actually happened.
+GitHub awards these automatically, so the profile may take a little time to show a new badge.
