@@ -92,6 +92,7 @@ def draw_frame(background: Image.Image, avatar: Image.Image, frame_index: int) -
         y = 294
         draw.rounded_rectangle((x, y - height, x + 7, y), radius=3, fill=(94, 234, 212, 220))
     draw.text((224, 284), "PLAYING  city pop / synthwave", font=small_font, fill=(148, 163, 184, 255))
+    canvas = Image.alpha_composite(canvas, overlay)
 
     center_x = 970
     bob = sin(phase) * 5
