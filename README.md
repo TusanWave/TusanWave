@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="TusanWave, Android developer working on music apps" />
+<img src="./assets/anime-hero.gif" width="100%" alt="Animated anime-inspired TusanWave banner with music controls and equalizer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=5EEAD4&center=true&vCenter=true&width=760&lines=Android+developer;Kotlin+%2B+Jetpack+Compose;music+apps+with+character" alt="Android developer, Kotlin and Jetpack Compose, music apps with character" />
 
@@ -13,10 +13,31 @@ I work on Android music apps with Kotlin and Jetpack Compose. Most of my time go
 
 <img src="./assets/focus-card.svg" width="100%" alt="Current focus: Qishui Music in CurrentMusicX" />
 
-<h2>What I'm working on</h2>
+<h2>Current focus</h2>
 
-- <strong>CurrentMusicX:</strong> preparing the Qishui Music source integration for review.
-- <strong><a href="https://github.com/bileizhen/CurrentMusicX/pull/326">Upstream PR #326</a>:</strong> adding Qishui Music support to CurrentMusicX.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>Shipping</strong><br />
+      Qishui Music support for CurrentMusicX, including search, playback, lyrics, comments, artist pages, and MV links.
+    </td>
+    <td width="33%" valign="top">
+      <strong>Reviewing</strong><br />
+      <a href="https://github.com/bileizhen/CurrentMusicX/pull/326">Upstream PR #326</a> keeps the integration aligned with the repository's existing source rules.
+    </td>
+    <td width="33%" valign="top">
+      <strong>Next</strong><br />
+      Smaller playback paths, cleaner recovery states, and fewer places where the UI loses context.
+    </td>
+  </tr>
+</table>
+
+<h2>What I care about</h2>
+
+- Playback state should survive real network and account failures.
+- A source integration should feel native to the app instead of exposing its backend.
+- Lyrics, comments, artist pages, and video links belong in the same loop as the player.
+- Small interface details matter when people use an app every day.
 
 <h2>Tools I use</h2>
 
@@ -47,11 +68,11 @@ I work on Android music apps with Kotlin and Jetpack Compose. Most of my time go
 | First pull request | Unlocked |
 | Joined GitHub | Unlocked |
 | Pull Shark | Criteria met with 3 merged pull requests |
-| Quickdraw | Criteria met by closing issue #4 quickly |
-| YOLO | Criteria met through a self-merged PR |
+| Quickdraw | Unlocked by closing [issue #4](https://github.com/TusanWave/TusanWave/issues/4) quickly |
+| YOLO | Submitted through a self-merged pull request |
 | Pair Extraordinaire | Needs a co-authored merged commit |
 | Galaxy Brain | Needs an accepted discussion answer |
 | Starstruck | 0 / 16 stars |
 | Public Sponsor | Needs a GitHub Sponsors payment |
 
-GitHub awards these automatically, so the profile may take a little time to show a new badge.
+GitHub awards badges automatically, so some may take a little time to appear.
