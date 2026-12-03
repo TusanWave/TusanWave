@@ -24,7 +24,7 @@ jobs:
         run: python scripts/build_profile_art.py
       - name: Commit generated image
         run: |
-          if git diff --quiet -- assets/anime-hero.gif; then
+          if [[ -z "$(git status --porcelain -- assets/anime-hero.gif)" ]]; then
             exit 0
           fi
           git config user.name "TusanWave"
