@@ -51,11 +51,22 @@
 
 </div>
 
-## TROPHY CASE
+## MILESTONES
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=TusanWave&theme=algolia&no-frame=true&no-bg=true&margin-w=12&column=6" alt="GitHub profile trophies" />
+<p align="center">
+  <img src="https://img.shields.io/badge/FIRST_REPOSITORY-UNLOCKED-0D1117?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="First repository unlocked" />
+  <img src="https://img.shields.io/badge/PULL_SHARK-UNLOCKED-0D1117?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="Pull Shark unlocked" />
+  <img src="https://img.shields.io/badge/QUICKDRAW-UNLOCKED-0D1117?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="Quickdraw unlocked" />
+  <img src="https://img.shields.io/badge/YOLO-UNLOCKED-0D1117?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="YOLO unlocked" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PAIR_EXTRAORDINAIRE-0%2F1-111827?style=for-the-badge&logo=github&logoColor=94A3B8" alt="Pair Extraordinaire progress 0 of 1" />
+  <img src="https://img.shields.io/badge/GALAXY_BRAIN-0%2F1-111827?style=for-the-badge&logo=github&logoColor=94A3B8" alt="Galaxy Brain progress 0 of 1" />
+  <img src="https://img.shields.io/badge/STARSTRUCK-0%2F16-111827?style=for-the-badge&logo=github&logoColor=94A3B8" alt="Starstruck progress 0 of 16" />
+</p>
 
 </div>
 
