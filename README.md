@@ -22,6 +22,7 @@
   <tr>
     <td width="54%" valign="top">
       <h3>CurrentMusicX / Qishui</h3>
+      <p><a href="https://github.com/bileizhen/CurrentMusicX/pull/326"><img src="https://img.shields.io/github/pulls/detail/state/bileizhen/CurrentMusicX/326?style=flat-square&label=QISHUI%20PR&color=5EEAD4" alt="CurrentMusicX Qishui pull request status" /></a></p>
       <p>Building a complete Qishui source for the Android music client: discovery, search, playback, playlists, lyrics, comments, artists, history, downloads, and personal radio.</p>
       <p><a href="https://github.com/bileizhen/CurrentMusicX/pull/326">Review the upstream integration -></a></p>
     </td>
