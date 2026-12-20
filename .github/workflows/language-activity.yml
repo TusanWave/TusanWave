@@ -1,0 +1,49 @@
+name: Update language activity
+
+on:
+  schedule:
+    - cron: '8,23,38,53 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/**', '.github/workflows/language-activity.yml']
+
+permissions:
+  contents: write
+concurrency:
+  group: language-activity
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+      - name: Get public repository revision
+        id: revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate 'users/TusanWave/repos?type=owner&per_page=100' --jq '.[] | [.id, .pushed_at] | @tsv' > "$RUNNER_TEMP/revisions"
+          echo "id=$(sort "$RUNNER_TEMP/revisions" | sha256sum | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@caa296126883cff596d87d8935842f9db880ef25
+        with:
+          path: cache
+          key: lang-v2-${{ hashFiles('scripts/languages.py') }}-${{ steps.revision.outputs.id }}
+          restore-keys: |
+            lang-v2-${{ hashFiles('scripts/languages.py') }}-
+      - name: Render estimates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/languages.py
+      - name: Publish changed totals
+        run: |
+          git add assets/languages.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh estimated language activity'
+          git push origin HEAD:main

@@ -1,43 +1,43 @@
-<img src="./assets/terminal.svg" width="1000" alt="TusanWave — Android playback, source integrations, and open-source tools">
+<img src="./assets/terminal.svg" width="1000" alt="TusanWave — Cross-platform software development for Android, macOS, Windows, Linux and the web">
 
 [![Public repositories](https://img.shields.io/badge/Repositories-Explore-111b20?style=flat-square&logo=github&logoColor=83efce)](https://github.com/TusanWave?tab=repositories)
 [![GitHub followers](https://img.shields.io/github/followers/TusanWave?style=flat-square&label=Followers&labelColor=111b20&color=176c5a)](https://github.com/TusanWave?tab=followers)
 [![GitHub Brief Kit release](https://img.shields.io/github/v/release/TusanWave/GitHub-Brief-Kit?style=flat-square&label=Desktop%20release&labelColor=111b20&color=176c5a)](https://github.com/TusanWave/GitHub-Brief-Kit/releases)
 
+<img src="./assets/languages.svg" width="1000" alt="Estimated development time and share by language across projects since December 2026">
+
+<details>
+  <summary>How the estimates work</summary>
+
+[GitHub Actions](https://github.com/TusanWave/TusanWave/actions/workflows/language-activity.yml) checks public projects every 15 minutes. The chart date changes when the totals change. Private work contributes a language-only snapshot from December 20, 2026.
+
+The [estimator](./scripts/languages.py) counts selected source files across branches, deduplicates commit IDs and skips merges and bots. It includes commits under the GitHub Brief Kit contributors name. Each commit gets 5 minutes plus 3 times the square root of weighted lines changed, capped at 4 hours. Deletions count half. Each language gets a share proportional to the square root of its weighted changes.
+
+These estimates describe development volume. Imports, squashes and generated code can skew them. They do not measure time spent in an editor.
+
+</details>
+
+## `~/stack`
+
+| Platform | Languages | Libraries and tools |
+| --- | --- | --- |
+| Android | Kotlin, Java | Jetpack Compose, Gradle |
+| macOS | Kotlin, Objective-C | Compose Multiplatform, AVFoundation, MediaPlayer |
+| Windows | Kotlin, C, C# | Win32, WASAPI, WPF |
+| Web & desktop | JavaScript, HTML, CSS | Node.js, Electron |
+| Automation | Python, PowerShell, Shell | GitHub Actions, Docker |
+
 ## `~/projects`
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>CurrentMusicX</h3>
-      <p><code>Android</code> · <code>Kotlin</code> · <code>Jetpack Compose</code></p>
-      <p>Upstream contributions to an Android music client: Qishui integration, playback diagnostics, and shareable lyric posters.</p>
-      <p><a href="https://github.com/bileizhen/CurrentMusicX">Upstream repository</a> · <a href="https://github.com/bileizhen/CurrentMusicX/pulls?q=is%3Apr+author%3ATusanWave">My pull requests</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>GitHub Brief Kit</h3>
-      <p><code>Desktop</code> · <code>Node.js</code> · <code>GitHub Actions</code></p>
-      <p>Turns pull requests, issues, and releases into bilingual posters. Runs as a desktop app, in GitHub Actions, or through a QQ bot.</p>
-      <p><a href="https://github.com/TusanWave/GitHub-Brief-Kit">Source code</a> · <a href="https://github.com/TusanWave/GitHub-Brief-Kit/releases">Download for macOS, Windows, or Linux</a></p>
-    </td>
-  </tr>
-</table>
+**[GitHub Brief Kit](https://github.com/TusanWave/GitHub-Brief-Kit)** · JavaScript, Node.js, Electron
 
-## `~/upstream`
+Bilingual posters generated from GitHub pull requests, issues and releases. Available as a [desktop app](https://github.com/TusanWave/GitHub-Brief-Kit/releases) for macOS, Windows and Linux, a GitHub Actions workflow and a QQ bot.
 
-| CurrentMusicX contribution | Live status |
-| --- | --- |
-| Recent playback for Kugou and QQ Music, plus Qishui comment pagination | [![PR 355 status](https://img.shields.io/github/pulls/detail/state/bileizhen/CurrentMusicX/355?style=flat-square&label=%23355)](https://github.com/bileizhen/CurrentMusicX/pull/355) |
-| Lyric selection and two poster styles | [![PR 354 status](https://img.shields.io/github/pulls/detail/state/bileizhen/CurrentMusicX/354?style=flat-square&label=%23354)](https://github.com/bileizhen/CurrentMusicX/pull/354) |
-| Playback source and resolution time in the player | [![PR 353 status](https://img.shields.io/github/pulls/detail/state/bileizhen/CurrentMusicX/353?style=flat-square&label=%23353)](https://github.com/bileizhen/CurrentMusicX/pull/353) |
-| Qishui favorites refresh and artist artwork | [![PR 352 status](https://img.shields.io/github/pulls/detail/state/bileizhen/CurrentMusicX/352?style=flat-square&label=%23352)](https://github.com/bileizhen/CurrentMusicX/pull/352) |
-| Qishui source integration | [![PR 326 status](https://img.shields.io/github/pulls/detail/state/bileizhen/CurrentMusicX/326?style=flat-square&label=%23326)](https://github.com/bileizhen/CurrentMusicX/pull/326) |
+**[CurrentMusicX](https://github.com/bileizhen/CurrentMusicX)** · Kotlin, Objective-C, C, C#
 
-## `~/toolchain`
+[Desktop port for macOS and Windows](https://github.com/bileizhen/CurrentMusicX/pull/424) with shared Kotlin playback logic, native audio and platform-specific installers. Android contributions include [Bilibili integration](https://github.com/bileizhen/CurrentMusicX/pull/398), [subtitle selection](https://github.com/bileizhen/CurrentMusicX/pull/401) and [Qishui integration](https://github.com/bileizhen/CurrentMusicX/pull/326).
 
-| Android development | Automation and delivery |
-| --- | --- |
-| `Kotlin` · `Jetpack Compose` · `Java` | `Node.js` · `Git` · `GitHub Actions` · `Linux` |
+[All upstream pull requests ↗](https://github.com/bileizhen/CurrentMusicX/pulls?q=is%3Apr+author%3ATusanWave)
 
 ## `~/activity`
 
