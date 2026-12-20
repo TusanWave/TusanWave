@@ -1,5 +1,6 @@
 <img src="./assets/terminal.svg" width="1000" alt="TusanWave — Cross-platform software development for Android, macOS, Windows, Linux and the web">
 
+[![Developer Journal](https://img.shields.io/badge/Blog-Developer_Journal-111111?style=flat-square&logo=githubpages&logoColor=white)](https://tusanwave.github.io/)
 [![Public repositories](https://img.shields.io/badge/Repositories-Explore-111b20?style=flat-square&logo=github&logoColor=83efce)](https://github.com/TusanWave?tab=repositories)
 [![GitHub followers](https://img.shields.io/github/followers/TusanWave?style=flat-square&label=Followers&labelColor=111b20&color=176c5a)](https://github.com/TusanWave?tab=followers)
 [![GitHub Brief Kit release](https://img.shields.io/github/v/release/TusanWave/GitHub-Brief-Kit?style=flat-square&label=Desktop%20release&labelColor=111b20&color=176c5a)](https://github.com/TusanWave/GitHub-Brief-Kit/releases)
