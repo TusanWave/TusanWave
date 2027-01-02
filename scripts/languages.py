@@ -43,7 +43,7 @@ def pages(path):
 
 def work_for_commit(item):
     repo, sha = item
-    cache = CACHE / ('v2-' + sha)
+    cache = CACHE / ('v3-' + sha)
     if cache.exists():
         return json.loads(cache.read_text())
     weights = collections.Counter()
@@ -54,7 +54,7 @@ def work_for_commit(item):
             path = Path(f['filename'])
             if set(path.parts) & {'vendor', 'node_modules', 'generated', 'dist', 'build', 'third_party'}:
                 continue
-            if '.min.' in path.name or f['status'] == 'renamed':
+            if '.min.' in path.name:
                 continue
             language = LANG.get(path.suffix[1:].lower())
             if path.suffix == '.inc' and path.parts[:1] == ('desktop',):
