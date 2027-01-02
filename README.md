@@ -30,6 +30,10 @@ These estimates describe development volume. Imports, squashes and generated cod
 
 ## `~/projects`
 
+**[Pinqo](https://github.com/TusanWave/Pinqo)** · JavaScript, Node.js, SQLite
+
+A self-hosted support bot for Slack, Telegram and QQ. [Try the local playground](https://github.com/TusanWave/Pinqo#quickstart) to look up a sample order, answer an FAQ or hand a conversation to a human without sending external messages.
+
 **[GitHub Brief Kit](https://github.com/TusanWave/GitHub-Brief-Kit)** · JavaScript, Node.js, Electron
 
 Bilingual posters generated from GitHub pull requests, issues and releases. Available as a [desktop app](https://github.com/TusanWave/GitHub-Brief-Kit/releases) for macOS, Windows and Linux, a GitHub Actions workflow and a QQ bot.
@@ -54,5 +58,5 @@ Bilingual posters generated from GitHub pull requests, issues and releases. Avai
 
 <details>
   <summary>GitHub milestones</summary>
-  <p><a href="https://github.com/TusanWave?tab=achievements">Pull Shark · Quickdraw · YOLO</a></p>
+  <p><a href="https://github.com/TusanWave?tab=achievements">View my GitHub achievements</a></p>
 </details>
